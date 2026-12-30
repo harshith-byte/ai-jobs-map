@@ -307,7 +307,11 @@ def write(jobs, cfg, today, stamp):
 
 def main():
     cfg = json.loads((ROOT / "config.json").read_text("utf-8"))
-    rules, places = compile_config(cfg), Places()
+    rules = compile_config(cfg)
+    try:
+        places = Places()
+    except (OSError, ValueError, LookupError) as e:
+        sys.exit(f"Cannot read scripts/plz.csv or scripts/cities.json: {e}. Previous data left untouched.")
     now = dt.datetime.now(dt.timezone.utc)
     today = now.strftime("%Y-%m-%d")
     cutoff = (now - dt.timedelta(days=cfg["max_age_days"])).strftime("%Y-%m-%d")
