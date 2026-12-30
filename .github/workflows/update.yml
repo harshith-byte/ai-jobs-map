@@ -36,6 +36,7 @@ jobs:
 
       - name: Fetch today's jobs
         id: fetch
+        if: github.event_name != 'push' # a code change publishes at once, with the saved data
         continue-on-error: true # still publish the last good data
         run: python scripts/update.py
 

@@ -15,6 +15,8 @@ A 3D map of open AI, platform and backend jobs in Germany. One block is one job.
 
 If the main source is down, the site keeps the last good data and the run is marked as failed, so GitHub emails you.
 
+A push to `main` skips steps 1 to 3 and publishes the saved data within a minute or two.
+
 To update right away: **Actions → Update jobs and publish → Run workflow**.
 
 ## Change what it shows
