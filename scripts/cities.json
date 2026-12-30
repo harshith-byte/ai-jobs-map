@@ -1,0 +1,357 @@
+{
+"Berlin": [
+"10117",
+"Berlin",
+"Berlin"
+],
+"Hamburg": [
+"20095",
+"Hamburg",
+"Hamburg"
+],
+"Munich": [
+"80331",
+"Bayern",
+"München"
+],
+"München": [
+"80331",
+"Bayern",
+"München"
+],
+"Cologne": [
+"50667",
+"Nordrhein-Westfalen",
+"Köln"
+],
+"Köln": [
+"50667",
+"Nordrhein-Westfalen",
+"Köln"
+],
+"Frankfurt": [
+"60311",
+"Hessen",
+"Frankfurt am Main"
+],
+"Frankfurt am Main": [
+"60311",
+"Hessen",
+"Frankfurt am Main"
+],
+"Stuttgart": [
+"70173",
+"Baden-Württemberg",
+"Stuttgart"
+],
+"Düsseldorf": [
+"40213",
+"Nordrhein-Westfalen",
+"Düsseldorf"
+],
+"Dusseldorf": [
+"40213",
+"Nordrhein-Westfalen",
+"Düsseldorf"
+],
+"Leipzig": [
+"04109",
+"Sachsen",
+"Leipzig"
+],
+"Dortmund": [
+"44137",
+"Nordrhein-Westfalen",
+"Dortmund"
+],
+"Essen": [
+"45127",
+"Nordrhein-Westfalen",
+"Essen"
+],
+"Bremen": [
+"28195",
+"Bremen",
+"Bremen"
+],
+"Dresden": [
+"01067",
+"Sachsen",
+"Dresden"
+],
+"Hanover": [
+"30159",
+"Niedersachsen",
+"Hannover"
+],
+"Hannover": [
+"30159",
+"Niedersachsen",
+"Hannover"
+],
+"Nuremberg": [
+"90402",
+"Bayern",
+"Nürnberg"
+],
+"Nürnberg": [
+"90402",
+"Bayern",
+"Nürnberg"
+],
+"Duisburg": [
+"47051",
+"Nordrhein-Westfalen",
+"Duisburg"
+],
+"Bochum": [
+"44787",
+"Nordrhein-Westfalen",
+"Bochum"
+],
+"Wuppertal": [
+"42103",
+"Nordrhein-Westfalen",
+"Wuppertal"
+],
+"Bielefeld": [
+"33602",
+"Nordrhein-Westfalen",
+"Bielefeld"
+],
+"Bonn": [
+"53111",
+"Nordrhein-Westfalen",
+"Bonn"
+],
+"Münster": [
+"48143",
+"Nordrhein-Westfalen",
+"Münster"
+],
+"Karlsruhe": [
+"76133",
+"Baden-Württemberg",
+"Karlsruhe"
+],
+"Mannheim": [
+"68159",
+"Baden-Württemberg",
+"Mannheim"
+],
+"Augsburg": [
+"86150",
+"Bayern",
+"Augsburg"
+],
+"Wiesbaden": [
+"65183",
+"Hessen",
+"Wiesbaden"
+],
+"Aachen": [
+"52062",
+"Nordrhein-Westfalen",
+"Aachen"
+],
+"Braunschweig": [
+"38100",
+"Niedersachsen",
+"Braunschweig"
+],
+"Kiel": [
+"24103",
+"Schleswig-Holstein",
+"Kiel"
+],
+"Chemnitz": [
+"09111",
+"Sachsen",
+"Chemnitz"
+],
+"Magdeburg": [
+"39104",
+"Sachsen-Anhalt",
+"Magdeburg"
+],
+"Freiburg": [
+"79098",
+"Baden-Württemberg",
+"Freiburg im Breisgau"
+],
+"Freiburg im Breisgau": [
+"79098",
+"Baden-Württemberg",
+"Freiburg im Breisgau"
+],
+"Mainz": [
+"55116",
+"Rheinland-Pfalz",
+"Mainz"
+],
+"Erfurt": [
+"99084",
+"Thüringen",
+"Erfurt"
+],
+"Rostock": [
+"18055",
+"Mecklenburg-Vorpommern",
+"Rostock"
+],
+"Kassel": [
+"34117",
+"Hessen",
+"Kassel"
+],
+"Potsdam": [
+"14467",
+"Brandenburg",
+"Potsdam"
+],
+"Saarbrücken": [
+"66111",
+"Saarland",
+"Saarbrücken"
+],
+"Heidelberg": [
+"69117",
+"Baden-Württemberg",
+"Heidelberg"
+],
+"Darmstadt": [
+"64283",
+"Hessen",
+"Darmstadt"
+],
+"Regensburg": [
+"93047",
+"Bayern",
+"Regensburg"
+],
+"Würzburg": [
+"97070",
+"Bayern",
+"Würzburg"
+],
+"Ingolstadt": [
+"85049",
+"Bayern",
+"Ingolstadt"
+],
+"Ulm": [
+"89073",
+"Baden-Württemberg",
+"Ulm"
+],
+"Heilbronn": [
+"74072",
+"Baden-Württemberg",
+"Heilbronn"
+],
+"Erlangen": [
+"91054",
+"Bayern",
+"Erlangen"
+],
+"Jena": [
+"07743",
+"Thüringen",
+"Jena"
+],
+"Koblenz": [
+"56068",
+"Rheinland-Pfalz",
+"Koblenz"
+],
+"Paderborn": [
+"33098",
+"Nordrhein-Westfalen",
+"Paderborn"
+],
+"Oldenburg": [
+"26122",
+"Niedersachsen",
+"Oldenburg"
+],
+"Osnabrück": [
+"49074",
+"Niedersachsen",
+"Osnabrück"
+],
+"Wolfsburg": [
+"38440",
+"Niedersachsen",
+"Wolfsburg"
+],
+"Göttingen": [
+"37073",
+"Niedersachsen",
+"Göttingen"
+],
+"Neuss": [
+"41460",
+"Nordrhein-Westfalen",
+"Neuss"
+],
+"Krefeld": [
+"47798",
+"Nordrhein-Westfalen",
+"Krefeld"
+],
+"Leverkusen": [
+"51373",
+"Nordrhein-Westfalen",
+"Leverkusen"
+],
+"Ludwigshafen": [
+"67059",
+"Rheinland-Pfalz",
+"Ludwigshafen"
+],
+"Garching": [
+"85748",
+"Bayern",
+"Garching bei München"
+],
+"Garching bei München": [
+"85748",
+"Bayern",
+"Garching bei München"
+],
+"Walldorf": [
+"69190",
+"Baden-Württemberg",
+"Walldorf"
+],
+"Tübingen": [
+"72070",
+"Baden-Württemberg",
+"Tübingen"
+],
+"Konstanz": [
+"78462",
+"Baden-Württemberg",
+"Konstanz"
+],
+"Lübeck": [
+"23552",
+"Schleswig-Holstein",
+"Lübeck"
+],
+"Halle": [
+"06108",
+"Sachsen-Anhalt",
+"Halle"
+],
+"Offenbach": [
+"63065",
+"Hessen",
+"Offenbach"
+],
+"Eschborn": [
+"65760",
+"Hessen",
+"Eschborn"
+]
+}

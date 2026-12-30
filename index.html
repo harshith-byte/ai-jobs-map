@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AI and backend jobs in Germany</title>
+<meta name="description" content="A 3D map of open AI, platform and backend jobs in Germany. One block is one job. Updated every day.">
+<meta name="theme-color" content="#d3dde3">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='2' y='9' width='5' height='5' fill='%23f4532b'/><rect x='9' y='9' width='5' height='5' fill='%2316324a'/><rect x='2' y='2' width='5' height='5' fill='%23ffc021'/></svg>">
+<link rel="preload" href="lib/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="map" aria-hidden="true"></canvas>
+<div id="labels"></div>
+
+<header>
+  <h1><span id="total">&nbsp;</span> AI and backend jobs in Germany</h1>
+  <p id="sub">1 block = 1 open job. Tap a city.</p>
+</header>
+
+<section id="panel" aria-label="Jobs">
+  <button id="grip" type="button" aria-expanded="false" aria-controls="body"><span></span><b>Show jobs</b></button>
+  <div id="controls">
+    <input id="q" type="search" placeholder="City, state, company, title or skill" aria-label="Search jobs" autocomplete="off">
+    <div id="tracks" role="group" aria-label="Kind of job"></div>
+    <div id="flags" role="group" aria-label="Filters">
+      <button type="button" data-flag="fresh" aria-pressed="false">New</button>
+      <button type="button" data-flag="remote" aria-pressed="false">Home office</button>
+      <button type="button" data-flag="english" aria-pressed="false">Ad in English</button>
+    </div>
+  </div>
+  <div id="body">
+    <div id="head"><h2 id="where"></h2><button id="back" type="button" hidden>All of Germany</button></div>
+    <details id="skills"><summary>Most wanted skills</summary><div id="bars"></div><p id="note"></p></details>
+    <ul id="list"></ul>
+    <button id="more" type="button" hidden>Show more</button>
+    <footer>
+      <p id="stamp"></p>
+      <p>Jobs come from the <a href="https://www.arbeitsagentur.de/jobsuche/">Bundesagentur für Arbeit</a> and <a href="https://www.arbeitnow.com/">Arbeitnow</a>. Sorting and skill tags are automatic, so check the ad itself.</p>
+    </footer>
+  </div>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>

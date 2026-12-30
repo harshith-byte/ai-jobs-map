@@ -1,0 +1,63 @@
+{
+  "title": "AI and backend jobs in Germany",
+  "max_age_days": 60,
+  "new_days": 3,
+  "pages_per_search": 6,
+  "max_details_per_run": 1200,
+  "searches": [
+    "AI Engineer", "KI Engineer", "KI Entwickler", "Machine Learning Engineer",
+    "Generative AI", "LLM", "MLOps",
+    "Platform Engineer", "DevOps Engineer", "Cloud Engineer", "Site Reliability Engineer",
+    "Backend Entwickler", "Backend Engineer", "Python Entwickler", "Python Developer", "Java Entwickler"
+  ],
+  "tracks": [
+    {
+      "id": "ai", "name": "AI engineering",
+      "title": "\\b(ai|ki|a\\.i\\.|genai|llms?|nlp|rag|agentic|machine learning|ml|mlops|deep learning|künstliche[rn]? intelligenz|artificial intelligence|computer vision)\\b"
+    },
+    {
+      "id": "platform", "name": "Platform and cloud",
+      "title": "\\b(platform|plattform|dev-?(sec)?-?ops|sre|site reliability|cloud|kubernetes|infrastructure|infrastruktur)\\b"
+    },
+    {
+      "id": "backend", "name": "Backend",
+      "title": "\\b(back-?end|python|java|spring|fastapi|software ?(engineer|developer|entwickler|entwicklerin|architekt|architect)|full-?stack)\\b"
+    }
+  ],
+  "title_must_match": "engineer|entwickl|develop|archite[ck]t|ingenieur|programmier|devops|devsecops|mlops|\\bsre\\b|scientist|administrator|spe[zc]ialist|consultant|expert",
+  "title_exclude": "werkstud|praktik|intern\\b|internship|trainee|ausbildung|azubi|student|thesis|abschlussarbeit|bachelorarbeit|masterarbeit|freelance|sales|vertrieb|marketing|recruit|account|\\bsps\\b|\\bplc\\b|hardware|mechanical|elektronik|embedded|\\bphp\\b|front-?end|abap|teacher|lehr|dozent|professor|rechts|jurist|\\bhr\\b|bauingenieur|javascript|typescript|datenschutz|\\bux\\b",
+  "skills": [
+    {"name": "Python", "re": "\\bpython\\b", "mine": true},
+    {"name": "Java", "re": "\\bjava\\b", "mine": true},
+    {"name": "Spring Boot", "re": "\\bspring( ?boot)?\\b", "mine": true},
+    {"name": "FastAPI", "re": "\\bfast ?api\\b", "mine": true},
+    {"name": "React", "re": "\\breact(\\.?js)?\\b", "mine": true},
+    {"name": "AWS", "re": "\\baws\\b|amazon web services", "mine": true},
+    {"name": "Docker", "re": "\\bdocker\\b", "mine": true},
+    {"name": "Jenkins", "re": "\\bjenkins\\b", "mine": true},
+    {"name": "PostgreSQL", "re": "\\bpostgre(s|sql)?\\b", "mine": true},
+    {"name": "SQL Server", "re": "\\b(ms ?)?sql[ -]?server\\b|\\bmssql\\b", "mine": true},
+    {"name": "OpenSearch", "re": "\\b(open|elastic) ?search\\b", "mine": true},
+    {"name": "Vector search", "re": "\\bfaiss\\b|vektor-?(datenbank|suche)|vector ?(db|database|search|store)|\\bpinecone\\b|\\bqdrant\\b|\\bweaviate\\b|\\bpgvector\\b", "mine": true},
+    {"name": "RAG", "re": "\\brag\\b|retrieval[- ]augmented", "mine": true},
+    {"name": "LLMs", "re": "\\bllms?\\b|large language model|\\bopenai\\b|\\bgpt\\b|sprachmodell", "mine": true},
+    {"name": "Kafka", "re": "\\bkafka\\b", "mine": true},
+    {"name": "LangChain", "re": "\\blang(chain|graph)\\b", "mine": true},
+    {"name": "AI agents", "re": "\\bagentic\\b|\\b(ai|ki)[- ]agent(s|en)?\\b|\\bagentensystem"},
+    {"name": "MCP", "re": "model context protocol|\\bmcp\\b"},
+    {"name": "Kubernetes", "re": "\\bkubernetes\\b|\\bk8s\\b"},
+    {"name": "Terraform", "re": "\\bterraform\\b"},
+    {"name": "Azure", "re": "\\bazure\\b"},
+    {"name": "Google Cloud", "re": "\\bgcp\\b|google cloud"},
+    {"name": "CI/CD", "re": "\\bci ?/ ?cd\\b|github actions|gitlab[- ]ci"},
+    {"name": "MLOps", "re": "\\bmlops\\b|\\bmlflow\\b|\\bkubeflow\\b"},
+    {"name": "PyTorch", "re": "\\bpytorch\\b"},
+    {"name": "TensorFlow", "re": "\\btensorflow\\b"},
+    {"name": "Observability", "re": "\\bprometheus\\b|\\bgrafana\\b|\\bopentelemetry\\b|\\bobservability\\b"},
+    {"name": "Linux", "re": "\\blinux\\b"},
+    {"name": "Ansible", "re": "\\bansible\\b"},
+    {"name": "Go", "re": "\\bgolang\\b|\\bgo\\b(?=[,/ ]+(python|java|rust|kotlin|c\\+\\+))"},
+    {"name": "Databricks", "re": "\\bdatabricks\\b"},
+    {"name": "Security", "re": "\\bdevsecops\\b|\\biso ?27001\\b|\\bowasp\\b"}
+  ]
+}
