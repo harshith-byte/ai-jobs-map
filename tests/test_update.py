@@ -1,5 +1,6 @@
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -77,6 +78,19 @@ class Records(unittest.TestCase):
     def test_dedupe_keeps_newest(self):
         a = {"title": "AI Engineer", "company": "X", "city": "Bonn", "date": "2026-12-01"}
         self.assertEqual(u.dedupe([a, {**a, "date": "2026-12-05"}])[0]["date"], "2026-12-05")
+
+    def test_damaged_history_starts_over(self):
+        old = u.DATA
+        with tempfile.TemporaryDirectory() as d:
+            u.DATA = Path(d)
+            try:
+                self.assertEqual(u.read_history(), [])
+                (u.DATA / "history.json").write_text("{broken")
+                self.assertEqual(u.read_history(), [])
+                (u.DATA / "history.json").write_text('[{"date":"2026-12-30","total":1}]')
+                self.assertEqual(len(u.read_history()), 1)
+            finally:
+                u.DATA = old
 
 
 if __name__ == "__main__":

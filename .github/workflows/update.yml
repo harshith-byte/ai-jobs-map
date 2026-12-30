@@ -41,13 +41,19 @@ jobs:
         run: python scripts/update.py
 
       - name: Save the data
+        id: save
+        continue-on-error: true # publish today's jobs even if saving fails
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "Update jobs $(date -u +%F)"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          for try in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((try * 5))
+          done
+          exit 1
 
       - name: Collect the site
         run: |
@@ -65,4 +71,10 @@ jobs:
         if: steps.fetch.outcome == 'failure'
         run: |
           echo "::error::The job sources could not be read. The site still shows the last good data."
+          exit 1
+
+      - name: Report a failed save
+        if: steps.save.outcome == 'failure'
+        run: |
+          echo "::error::The new data could not be saved to the repository. The site was still published with it."
           exit 1

@@ -271,6 +271,18 @@ def read_old():
         return {"jobs": []}
 
 
+def read_history():
+    """Past daily totals. A missing or damaged file starts a new history."""
+    try:
+        hist = json.loads((DATA / "history.json").read_text("utf-8"))
+        return [h for h in hist if isinstance(h, dict) and "date" in h] if isinstance(hist, list) else []
+    except FileNotFoundError:
+        return []
+    except (OSError, ValueError) as e:
+        log(f"history.json is unreadable, starting a new one: {e}")
+        return []
+
+
 def write(jobs, cfg, today, stamp):
     keep = ("id", "src", "track", "title", "company", "city", "state", "lat", "lon", "date",
             "remote", "pay", "url", "skills", "read", "lang", "german")
@@ -282,15 +294,14 @@ def write(jobs, cfg, today, stamp):
         "skills": [{"name": s["name"], "mine": bool(s.get("mine"))} for s in cfg["skills"]],
         "jobs": rows,
     }
+    hist = read_history()
     DATA.mkdir(exist_ok=True)
     body = json.dumps(out, ensure_ascii=False, separators=(",", ":")).replace(',{"id":', ',\n{"id":')
     (DATA / "jobs.json").write_text(body + "\n", "utf-8")
 
-    hist_path = DATA / "history.json"
-    hist = json.loads(hist_path.read_text("utf-8")) if hist_path.exists() else []
     counts = {t["id"]: sum(j["track"] == t["id"] for j in jobs) for t in cfg["tracks"]}
     hist = [h for h in hist if h["date"] != today] + [{"date": today, "total": len(jobs), **counts}]
-    hist_path.write_text(json.dumps(hist[-400:], separators=(",", ":")).replace("},", "},\n") + "\n", "utf-8")
+    (DATA / "history.json").write_text(json.dumps(hist[-400:], separators=(",", ":")).replace("},", "},\n") + "\n", "utf-8")
     return counts
 
 
